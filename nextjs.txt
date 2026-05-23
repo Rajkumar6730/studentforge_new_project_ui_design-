@@ -1,0 +1,55 @@
+step1:
+install node.js
+
+INSTALL PACKAGES:
+
+npm install react-router-dom
+npm install axios
+npm install react-icons
+npm install react-toastify
+npm install react-router-dom axios
+npm install auth
+
+required packages list: npm list
+
+npm install        install all the dependencies in your project
+npm install <foo>  add the <foo> dependency to your project
+npm test           run this project's tests
+npm run <foo>      run the script named <foo>
+npm <command> -h   quick help on <command>
+npm -l             display usage info for all commands
+npm help <term>    search for help on <term> (in a browser)
+npm help npm       more involved overview (in a browser)
+
+All commands:
+
+    access, adduser, audit, bugs, cache, ci, completion,
+    config, dedupe, deprecate, diff, dist-tag, docs, doctor,
+    edit, exec, explain, explore, find-dupes, fund, get, help,
+    help-search, init, install, install-ci-test, install-test,
+    link, ll, login, logout, ls, org, outdated, owner, pack,
+    ping, pkg, prefix, profile, prune, publish, query, rebuild,
+    repo, restart, root, run, sbom, search, set, shrinkwrap,
+    star, stars, start, stop, team, test, token, trust,
+    undeprecate, uninstall, unpublish, unstar, update, version,
+    view, whoami
+
+
+step2:
+1. create a folder name the folder. (floder name ai-live-server)
+
+2. to start the app :
+
+1. npx create-next-app
+2. npx create-next-app@latest appname (ai-server)
+3. cd to folder(cd ai-server)
+
+it automatically comes in bult feature nextjs specations.
+
+step4: now we can create a web pages in src/app (like home,login,register,dashboard,about ect...) 
+
+step5: to run the server:
+
+1. New project=>cmd
+2. cd ai-server
+3. npm run dev
